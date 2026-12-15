@@ -4,7 +4,7 @@ cask "keepitchill" do
 
   url "https://github.com/tejassudsfp/keepitchill/releases/download/v#{version}/KeepItChill-#{version}.dmg"
   name "Keep It Chill"
-  desc "Menu bar app that watches your Mac's health and helps reclaim disk space"
+  desc "Menu bar monitor for system health that also helps reclaim disk space"
   homepage "https://github.com/tejassudsfp/keepitchill"
 
   livecheck do
@@ -12,7 +12,7 @@ cask "keepitchill" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Keep It Chill.app"
 
